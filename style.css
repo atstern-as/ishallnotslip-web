@@ -53,3 +53,7 @@ li { margin-bottom: 0.4rem; }
 footer { margin-top: 4rem; border-top: 1px solid var(--kant); padding: 2rem 0 3rem; color: var(--dempet); font-size: 0.95rem; }
 footer p { margin-bottom: 0.6rem; }
 .dato { color: var(--dempet); }
+
+header.topp .sprak { margin-left: auto; font-size: 0.95rem; color: var(--dempet); }
+header.topp .sprak a { font-weight: 400; font-size: 0.95rem; color: var(--dempet); }
+header.topp .sprak a[aria-current="page"] { color: var(--tekst); font-weight: 600; }

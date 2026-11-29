@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritetspolicy – iShallNotSlip</title>
+<meta name="description" content="Hur iShallNotSlip hanterar bilens ungefärliga position.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F47B20' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 1.5L12 22.5 M2.91 6.75L21.09 17.25 M2.91 17.25L21.09 6.75'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="nb" href="https://ishallnotslip.atstern.com/personvern.html">
+<link rel="alternate" hreflang="sv" href="https://ishallnotslip.atstern.com/sv/integritet.html">
+</head>
+<body>
+<header class="topp"><div class="innhold"><a href="./"><svg viewBox="0 0 24 24" fill="none" stroke="#F47B20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1.5L12 22.5 M2.91 6.75L21.09 17.25 M2.91 17.25L21.09 6.75 M12 6.4L9.47 4.12 M12 6.4L14.53 4.12 M7.15 9.2L3.92 10.25 M7.15 9.2L6.44 5.87 M7.15 14.8L6.44 18.13 M7.15 14.8L3.92 13.75 M12 17.6L14.53 19.88 M12 17.6L9.47 19.88 M16.85 14.8L20.08 13.75 M16.85 14.8L17.56 18.13 M16.85 9.2L17.56 5.87 M16.85 9.2L20.08 10.25"/></svg></a><a href="./">iShallNotSlip</a><nav class="sprak" aria-label="Språk"><a href="../personvern.html" lang="nb">Norsk</a> · <a href="integritet.html" aria-current="page" lang="sv">Svenska</a></nav></div></header>
+<main class="innhold">
+<h1>Integritetspolicy för iShallNotSlip</h1>
+<p class="dato">Senast uppdaterad: 29 november 2026</p>
+
+<h2>Vem som är ansvarig</h2>
+<p>atStern AS (org.nr 837 920 892, Norge) är personuppgiftsansvarig för de personuppgifter som behandlas i iShallNotSlip. Du når oss på <a href="mailto:support@atstern.com">support@atstern.com</a>.</p>
+
+<h2>Vad appen gör</h2>
+<p>iShallNotSlip är en app för bilar med Android Automotive, till exempel Polestar 4. Den visar luft- och vägbanetemperatur där bilen är, i Sverige och Norge, och varnar föraren när det finns risk för frost på vägen. För att göra det behöver appen veta ungefär var bilen befinner sig.</p>
+
+<h2>Vilka uppgifter som behandlas</h2>
+<ul>
+<li><strong>Ungefärlig position.</strong> Appen använder bara behörigheten för ungefärlig position. Innan positionen skickas från bilen avrundas den till ungefär en kilometer.</li>
+<li><strong>IP-adress.</strong> Som vid all kommunikation på internet ser servern bilens IP-adress. Den används bara för att leverera svaret och för att skydda tjänsten mot missbruk, och den sparas inte av oss.</li>
+</ul>
+<p>Appen samlar inte in namn, e-postadress, konto, fordonsdata eller annan information som identifierar dig. Det finns ingen inloggning.</p>
+
+<h2>Hur positionen används</h2>
+<p>Den avrundade positionen skickas till vår server ungefär var femte minut, eller när bilen har flyttat sig ungefär två kilometer. Servern använder den för att hitta närmaste mätstation och en beräknad temperatur för området, och skickar tillbaka temperaturerna till bilen. Positionen används inte till något annat.</p>
+<p>Appen använder positionen även när den körs i bakgrunden. Det behövs för att frostvarningarna ska fungera utan att föraren måste öppna appen vid varje resa. Du kan när som helst stänga av åtkomsten i bilens inställningar, men då fungerar inte varningarna.</p>
+
+<h2>Vem som tar emot uppgifter</h2>
+<ul>
+<li><strong>Cloudflare, Inc.</strong> driver vår server och behandlar positionen och IP-adressen för vår räkning. Cloudflare är vårt personuppgiftsbiträde, och vi har ett personuppgiftsbiträdesavtal med dem. Överföring till USA sker med stöd av ramverket för dataskydd mellan EU och USA (Data Privacy Framework).</li>
+<li><strong>Meteorologisk institutt (MET Norway)</strong> tar emot den avrundade positionen från vår server, inte från bilen, för att hämta mätningar och beräknad temperatur. MET får inga uppgifter om vem som frågar.</li>
+<li><strong>SMHI, Trafikverket och Statens vegvesen</strong> tar inte emot några uppgifter. Servern hämtar alla mätningar för hela landet och hittar närmaste station själv.</li>
+<li><strong>Google</strong> behandlar köpet av appen via Google Play, enligt Googles egen integritetspolicy.</li>
+</ul>
+
+<h2>Lagring</h2>
+<ul>
+<li><strong>På servern</strong> sparas inga positioner, och vi för ingen logg över förfrågningar. Temperatursvar kan återanvändas i upp till fem minuter för bilar i samma område, men de innehåller inga uppgifter om bilen eller föraren.</li>
+<li><strong>I bilen</strong> sparas det senaste temperatursvaret och dina inställningar, till exempel om frostvarningar är på. Detta raderas när appen avinstalleras.</li>
+</ul>
+
+<h2>Vad vi inte gör</h2>
+<ul>
+<li>Vi visar ingen reklam.</li>
+<li>Vi säljer eller delar inte uppgifter med andra än dem som nämns ovan.</li>
+<li>Vi skapar ingen profil av dig, och vi spårar dig inte mellan appar eller tjänster.</li>
+<li>Vi sparar ingen körhistorik.</li>
+</ul>
+
+<h2>Rättslig grund</h2>
+<p>Vi behandlar den ungefärliga positionen eftersom det är nödvändigt för att leverera tjänsten du har köpt, enligt artikel 6.1 b i dataskyddsförordningen. Behandlingen av IP-adressen för att skydda tjänsten mot missbruk grundar sig på vårt berättigade intresse av att hålla tjänsten stabil och säker, enligt artikel 6.1 f.</p>
+
+<h2>Dina rättigheter</h2>
+<p>Du har rätt till tillgång, rättelse, radering och begränsning av behandlingen, och att invända mot den. Eftersom vi inte sparar uppgifter om dig har vi som regel inget att ge tillgång till eller radera. Du kan ändå alltid kontakta oss på <a href="mailto:support@atstern.com">support@atstern.com</a>.</p>
+<p>Om du anser att vi behandlar uppgifter i strid med reglerna kan du lämna klagomål till <a href="https://www.imy.se">Integritetsskyddsmyndigheten (IMY)</a> eller till den norska tillsynsmyndigheten <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
+
+<h2>Källor för väderdata</h2>
+<p>Temperaturerna i appen kommer från SMHI och Meteorologisk institutt (MET Norway), licensierade under Creative Commons Erkännande 4.0, från Statens vegvesen, licensierat under Norsk lisens for offentlige data (NLOD), och från Trafikverket. Stationernas höjd kommer från Kartverket och MET Norway. Källorna anges i appen där data visas.</p>
+<p>Temperaturerna är mätningar och beräkningar från stationer i närheten och kan avvika från förhållandena precis där du kör. Lufttemperaturen säger inte säkert om vägen är hal. Appen är ett hjälpmedel och ersätter inte förarens egen bedömning.</p>
+
+<h2>Ändringar</h2>
+<p>Vi uppdaterar den här policyn om appen ändras på ett sätt som påverkar integriteten. Datumet överst visar när den senast ändrades.</p>
+
+<h2>Kontakt</h2>
+<p>atStern AS<br>E-post: <a href="mailto:support@atstern.com">support@atstern.com</a></p>
+</main>
+<footer><div class="innhold">
+<p>iShallNotSlip är gjord av atStern AS. Kontakt: <a href="mailto:support@atstern.com">support@atstern.com</a> · <a href="integritet.html">Integritetspolicy</a> · <a href="villkor.html">Användarvillkor</a></p>
+<p>Väderdata från Meteorologisk institutt (MET Norway, CC BY 4.0), Statens vegvesen (NLOD), SMHI (CC BY 4.0) och Trafikverket. Höjddata från Kartverket (CC BY 4.0).</p>
+<p>iShallNotSlip är en oberoende app och har ingen koppling till Polestar, Meteorologisk institutt, Statens vegvesen, SMHI eller Trafikverket. Polestar är ett varumärke som tillhör sin ägare.</p>
+</div></footer>
+</body>
+</html>
